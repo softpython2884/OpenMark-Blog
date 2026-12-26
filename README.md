@@ -1,5 +1,8 @@
 # OpenMark Blog Platform
 
+> [!WARNING]
+> Old experiment, made for fun and mostly vibecoded. It isn't stable or secure, and some features don't work. Don't use it in production.
+
 Welcome to OpenMark, a modern, open-source blogging platform built with a powerful and scalable technology stack. This platform provides a rich-media editing experience, robust user management, and AI-powered features to enhance content creation.
 
 ## ✨ Features
